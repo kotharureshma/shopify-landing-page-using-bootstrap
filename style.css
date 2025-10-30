@@ -1,0 +1,496 @@
+
+body {
+    
+    background-color: #000000;
+    margin: 0;
+    font-family:sans-serif;
+    color: #ffffff;
+}
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.shopify-navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background-color: #000000; 
+    z-index: 1000;
+    
+   
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-right: 2.5rem; 
+}
+.logo-icon {
+    color: #50B83C; 
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+.logo-text {
+    font-weight: bold;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    font-size: 20px; /* Shopify style */
+    justify-content: center;
+}
+
+
+.nav-links a {
+    
+    font-size: 1rem;
+    padding: 0.5rem 0; 
+    align-items: center;
+}
+.nav-links select {
+    background-color: #000;
+    border: none;
+    color: white;
+    font-size: 20px;
+    padding: 0;
+    cursor: pointer;
+}
+
+
+.log-in {
+    font-size: 0.95rem;
+    margin-right: 1.5rem;
+}
+
+.start {
+    
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    border-radius:30px;
+}
+.start:hover{
+    background-color: grey;
+
+}
+
+
+.hero-placeholder {
+    padding: 8rem 3rem;
+    background-image: url("https://img.freepik.com/premium-photo/man-glasses-looks-seriously-laptop-screen-works-computer-night-dark_169016-14301.jpg");
+     background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+     margin-bottom:70px;
+}
+.hero-placeholder p{
+    margin-bottom: 40px;
+    font-size:40px;
+}
+.hero-placeholder h1 {
+    font-size: 100px;
+    
+}
+.hero-start{ 
+     background-color: #ffffff;
+            color: #000000;
+            padding: 12px 12px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 25px;
+            text-align: center;
+            cursor: pointer;
+            border: none;
+          
+}
+.hero-start:hover{
+     background-color: grey;
+}
+.second-section{
+    margin-left:80px;
+    margin-right: 80px;
+    margin-bottom:90px;
+}
+.second-section h1{
+    font-size: 80px;
+}
+.second-section p{
+    font-size:50px;
+    cursor:pointer;
+    color:grey;
+}
+.second-section span:hover{
+    background-image: linear-gradient(to right, blue, green);
+
+}
+
+
+.images {
+    /* 🎯 Key: Use Flexbox to align images side-by-side */
+    display: flex; 
+    
+    /* 🎯 Key: Apply scrolling to the container */
+    overflow-x: scroll; 
+    overflow-y: hidden;
+    
+    /* Ensures images stay on one line for scrolling */
+    white-space: nowrap; 
+    
+    /* Padding for visual spacing around the scrollable area */
+    padding: 20px 3rem; 
+    box-sizing: border-box;
+
+    /* Hide the scrollbar for a cleaner look */
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.images::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+.images img {
+    border-radius: 8px;
+    
+    /* Set fixed dimensions for all images */
+    width: 300px;
+    height: 200px;
+    
+    cursor: pointer;
+    
+    /* 🎯 Key: Creates the gap between each image */
+     margin-right: 25px;
+    
+    /* Ensures the image maintains its size and doesn't shrink */
+    flex-shrink: 0; 
+    
+    object-fit: cover;
+    
+    /* Smooth transition for hover effects */
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out; 
+    filter: blur(0px); 
+    transform: scale(1);
+}
+
+
+.images img:hover {
+    filter: blur(3px); 
+    transform: scale(1.05);
+}
+
+
+.fourth-section{
+    display:flex;
+    gap:90px;
+    margin-left:70px;
+    margin-right:80px;
+     margin-bottom:90px;
+}
+
+.fourth-section h1{
+      font-size:50px;
+}
+.fourth-section h2{
+    color:grey;
+    margin-top:85px;
+    font-size:20px;
+}
+
+
+
+.imagesoffive {
+    display: flex; 
+    align-items: flex-start; 
+    white-space: nowrap; 
+    overflow-x: scroll; 
+    overflow-y: hidden;
+    padding: 20px 3rem; 
+    box-sizing: border-box;
+    
+    
+}
+
+.imagesoffive::-webkit-scrollbar {
+    display: none;
+}
+
+.image-card {
+    
+    width: 400px; 
+    flex-shrink: 0; 
+    margin-left: 20px; 
+    /* white-space: normal; ensures text inside the card wraps */
+    white-space: normal;
+}
+
+
+.imagesoffive .image-card:first-child {
+    margin-left: 0;
+}
+
+
+.image-card img {
+    /* Images must take up 100% of the card width */
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    
+    /* Ensure smooth transition */
+    transition: filter 0.3s ease-in-out; 
+    filter: blur(0px); 
+}
+.image-card span{
+    color:darkcyan;
+}
+
+.image-card h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+.image-card p {
+    font-size: 1rem;
+    color: #b3b3b3; /* Lighter text color */
+    line-height: 1.5;
+}
+
+
+.image-card:hover img {
+    filter: blur(3px); 
+    /* The scale transform should be applied to the image to make it pop */
+    transform: scale(1.05); 
+}
+
+.btn-outline{
+  
+    border:1px solid white;
+    border-radius:30px;
+    padding:10px 15px;
+}
+.button-container{
+    margin-bottom:50px;
+}
+.info{
+    display:flex;
+     margin-left:80px;
+  gap:90px;
+  margin-right: 80px;
+}
+
+.copied {
+    padding: 80px 200px 80px 80px;
+}
+
+.copied img {
+    display: block; 
+    margin: 0;
+    width: 100%; 
+    height: auto; 
+}
+
+.earth-section {
+    background-color: rgb(73, 100, 0); 
+    color: #ffffff;
+    padding: 1rem 1rem; 
+    overflow: hidden; /* Prevents overflow if the image is too large */
+}
+
+.earth-content {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    margin: 0 auto;
+}
+
+
+.earth-image {
+    width: 55%; 
+    height: auto;
+    display: block;
+    margin-right: 5%; 
+}
+
+.earth-text h1 {
+  
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.earth-text p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #cccccc; 
+}
+
+/* --- FOOTER --- */
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 3rem 5rem 1rem; 
+}
+
+
+.footer-divider {
+    margin-top:1px;
+    border: none;
+    border-top: 1px solid #333; 
+    margin: 3rem 0 1.5rem 0;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 2rem;
+}
+
+.footer-logo {
+    flex-basis: 10%; 
+
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 30px;
+    flex-basis: 85%;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.col-heading {
+    font-weight: bold;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    color: #ffffff; 
+}
+
+.footer-col a {
+    color: #b3b3b3; 
+    text-decoration: none;
+    font-size: 0.9rem;
+    line-height: 1.8; 
+    transition: color 0.2s;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+}
+
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding-top: 1rem;
+    font-size: 0.85rem;
+}
+
+.footer-legal, .footer-social {
+    display: flex;
+    align-items: center;
+}
+
+.footer-legal a, .privacy-choices a, .language-selector {
+    color: #b3b3b3;
+    text-decoration: none;
+    margin-right: 1.5rem; 
+    transition: color 0.2s;
+}
+
+.footer-legal a:hover {
+    text-decoration: underline;
+}
+
+.privacy-choices {
+    padding-left: 1rem;
+    border-left: 1px solid #333; 
+    margin-right: auto; 
+}
+
+.language-selector {
+    margin-right: 2rem;
+    font-weight: bold;
+    color: #b3b3b3;
+    border:none;
+    background-color: #000000;
+    
+}
+
+.footer-social span {
+    margin-left: 15px;
+    color: #b3b3b3;
+    cursor: pointer;
+    transition: color 0.2s;
+    font-size: 1.1rem; 
+}
+
+.footer-social span:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .main-footer {
+        padding: 2rem 1.5rem 1rem;
+    }
+    .footer-main {
+        flex-direction: column;
+    }
+    .footer-columns {
+    
+        grid-template-columns: repeat(3, 1fr); 
+        margin-top: 2rem;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    .footer-legal, .privacy-choices {
+        margin-bottom: 0.5rem;
+        flex-wrap: wrap; 
+    }
+    .privacy-choices {
+        border-left: none; 
+        padding-left: 0;
+    }
+    .footer-social {
+        margin-top: 1rem;
+    }
+}
